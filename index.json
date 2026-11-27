@@ -1,0 +1,1388 @@
+[
+  {
+    "slug": "almaguer",
+    "name": "Almaguer",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "almaguer__alcaldia.json",
+        "size_kb": 9.5
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "almaguer__concejo.json",
+        "size_kb": 42.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "almaguer__gobernacion.json",
+        "size_kb": 13.3
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "almaguer__asamblea.json",
+        "size_kb": 90.0
+      }
+    ]
+  },
+  {
+    "slug": "argelia",
+    "name": "Argelia",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "argelia__alcaldia.json",
+        "size_kb": 12.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "argelia__concejo.json",
+        "size_kb": 81.7
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "argelia__gobernacion.json",
+        "size_kb": 15.6
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "argelia__asamblea.json",
+        "size_kb": 105.2
+      }
+    ]
+  },
+  {
+    "slug": "balboa",
+    "name": "Balboa",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "balboa__alcaldia.json",
+        "size_kb": 9.6
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "balboa__concejo.json",
+        "size_kb": 67.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "balboa__gobernacion.json",
+        "size_kb": 12.6
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "balboa__asamblea.json",
+        "size_kb": 106.2
+      }
+    ]
+  },
+  {
+    "slug": "bolivar",
+    "name": "Bolivar",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "bolivar__alcaldia.json",
+        "size_kb": 51.9
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "bolivar__concejo.json",
+        "size_kb": 164.2
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "bolivar__gobernacion.json",
+        "size_kb": 59.9
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "bolivar__asamblea.json",
+        "size_kb": 214.5
+      }
+    ]
+  },
+  {
+    "slug": "buenos_aires",
+    "name": "Buenos Aires",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "buenos_aires__alcaldia.json",
+        "size_kb": 11.8
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "buenos_aires__concejo.json",
+        "size_kb": 82.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "buenos_aires__gobernacion.json",
+        "size_kb": 17.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "buenos_aires__asamblea.json",
+        "size_kb": 130.6
+      }
+    ]
+  },
+  {
+    "slug": "cajibio",
+    "name": "Cajibio",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "cajibio__alcaldia.json",
+        "size_kb": 15.6
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "cajibio__concejo.json",
+        "size_kb": 93.8
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "cajibio__gobernacion.json",
+        "size_kb": 17.6
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "cajibio__asamblea.json",
+        "size_kb": 134.8
+      }
+    ]
+  },
+  {
+    "slug": "caldono",
+    "name": "Caldono",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "caldono__alcaldia.json",
+        "size_kb": 9.5
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "caldono__concejo.json",
+        "size_kb": 96.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "caldono__gobernacion.json",
+        "size_kb": 12.6
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "caldono__asamblea.json",
+        "size_kb": 114.9
+      }
+    ]
+  },
+  {
+    "slug": "caloto",
+    "name": "Caloto",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "caloto__alcaldia.json",
+        "size_kb": 17.0
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "caloto__concejo.json",
+        "size_kb": 124.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "caloto__gobernacion.json",
+        "size_kb": 19.3
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "caloto__asamblea.json",
+        "size_kb": 138.6
+      }
+    ]
+  },
+  {
+    "slug": "corinto",
+    "name": "Corinto",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "corinto__alcaldia.json",
+        "size_kb": 9.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "corinto__concejo.json",
+        "size_kb": 80.6
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "corinto__gobernacion.json",
+        "size_kb": 10.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "corinto__asamblea.json",
+        "size_kb": 95.9
+      }
+    ]
+  },
+  {
+    "slug": "el_tambo",
+    "name": "El Tambo",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "el_tambo__alcaldia.json",
+        "size_kb": 46.0
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "el_tambo__concejo.json",
+        "size_kb": 205.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "el_tambo__gobernacion.json",
+        "size_kb": 53.2
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "el_tambo__asamblea.json",
+        "size_kb": 230.4
+      }
+    ]
+  },
+  {
+    "slug": "florencia",
+    "name": "Florencia",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "florencia__alcaldia.json",
+        "size_kb": 3.6
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "florencia__concejo.json",
+        "size_kb": 34.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "florencia__gobernacion.json",
+        "size_kb": 6.2
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "florencia__asamblea.json",
+        "size_kb": 61.5
+      }
+    ]
+  },
+  {
+    "slug": "guachene",
+    "name": "Guachene",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "guachene__alcaldia.json",
+        "size_kb": 10.3
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "guachene__concejo.json",
+        "size_kb": 112.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "guachene__gobernacion.json",
+        "size_kb": 13.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "guachene__asamblea.json",
+        "size_kb": 123.5
+      }
+    ]
+  },
+  {
+    "slug": "guapi",
+    "name": "Guapi",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "guapi__alcaldia.json",
+        "size_kb": 28.2
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "guapi__concejo.json",
+        "size_kb": 120.5
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "guapi__gobernacion.json",
+        "size_kb": 23.2
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "guapi__asamblea.json",
+        "size_kb": 105.1
+      }
+    ]
+  },
+  {
+    "slug": "inza",
+    "name": "Inza",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "inza__alcaldia.json",
+        "size_kb": 13.4
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "inza__concejo.json",
+        "size_kb": 81.7
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "inza__gobernacion.json",
+        "size_kb": 18.1
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "inza__asamblea.json",
+        "size_kb": 116.1
+      }
+    ]
+  },
+  {
+    "slug": "jambalo",
+    "name": "Jambalo",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "jambalo__alcaldia.json",
+        "size_kb": 5.7
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "jambalo__concejo.json",
+        "size_kb": 24.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "jambalo__gobernacion.json",
+        "size_kb": 9.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "jambalo__asamblea.json",
+        "size_kb": 69.5
+      }
+    ]
+  },
+  {
+    "slug": "la_sierra",
+    "name": "La Sierra",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "la_sierra__alcaldia.json",
+        "size_kb": 5.4
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "la_sierra__concejo.json",
+        "size_kb": 47.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "la_sierra__gobernacion.json",
+        "size_kb": 5.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "la_sierra__asamblea.json",
+        "size_kb": 52.1
+      }
+    ]
+  },
+  {
+    "slug": "la_vega",
+    "name": "La Vega",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "la_vega__alcaldia.json",
+        "size_kb": 13.3
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "la_vega__concejo.json",
+        "size_kb": 74.6
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "la_vega__gobernacion.json",
+        "size_kb": 17.2
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "la_vega__asamblea.json",
+        "size_kb": 125.4
+      }
+    ]
+  },
+  {
+    "slug": "lopez_micay",
+    "name": "Lopez (Micay)",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "lopez_micay__alcaldia.json",
+        "size_kb": 18.6
+      },
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "lopez_micay__alcaldia.json",
+        "size_kb": 7.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "lopez_micay__concejo.json",
+        "size_kb": 64.0
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "lopez_micay__concejo.json",
+        "size_kb": 30.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "lopez_micay__gobernacion.json",
+        "size_kb": 21.6
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "lopez_micay__gobernacion.json",
+        "size_kb": 8.5
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "lopez_micay__asamblea.json",
+        "size_kb": 66.3
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "lopez_micay__asamblea.json",
+        "size_kb": 32.2
+      }
+    ]
+  },
+  {
+    "slug": "mercaderes",
+    "name": "Mercaderes",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "mercaderes__alcaldia.json",
+        "size_kb": 14.9
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "mercaderes__concejo.json",
+        "size_kb": 89.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "mercaderes__gobernacion.json",
+        "size_kb": 18.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "mercaderes__asamblea.json",
+        "size_kb": 110.9
+      }
+    ]
+  },
+  {
+    "slug": "miranda",
+    "name": "Miranda",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "miranda__alcaldia.json",
+        "size_kb": 14.4
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "miranda__concejo.json",
+        "size_kb": 146.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "miranda__gobernacion.json",
+        "size_kb": 14.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "miranda__asamblea.json",
+        "size_kb": 117.3
+      }
+    ]
+  },
+  {
+    "slug": "morales",
+    "name": "Morales",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "morales__alcaldia.json",
+        "size_kb": 14.2
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "morales__concejo.json",
+        "size_kb": 117.2
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "morales__gobernacion.json",
+        "size_kb": 16.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "morales__asamblea.json",
+        "size_kb": 127.3
+      }
+    ]
+  },
+  {
+    "slug": "padilla",
+    "name": "Padilla",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "padilla__alcaldia.json",
+        "size_kb": 10.7
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "padilla__concejo.json",
+        "size_kb": 65.9
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "padilla__gobernacion.json",
+        "size_kb": 9.8
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "padilla__asamblea.json",
+        "size_kb": 88.7
+      }
+    ]
+  },
+  {
+    "slug": "paez_belalcazar",
+    "name": "Paez (Belalcazar)",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "paez_belalcazar__alcaldia.json",
+        "size_kb": 12.6
+      },
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "paez_belalcazar__alcaldia.json",
+        "size_kb": 4.7
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "paez_belalcazar__concejo.json",
+        "size_kb": 53.3
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "paez_belalcazar__concejo.json",
+        "size_kb": 34.5
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "paez_belalcazar__gobernacion.json",
+        "size_kb": 17.8
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "paez_belalcazar__gobernacion.json",
+        "size_kb": 7.4
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "paez_belalcazar__asamblea.json",
+        "size_kb": 93.2
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "paez_belalcazar__asamblea.json",
+        "size_kb": 43.4
+      }
+    ]
+  },
+  {
+    "slug": "patia_el_bordo",
+    "name": "Patia (El Bordo)",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "patia_el_bordo__alcaldia.json",
+        "size_kb": 14.3
+      },
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "patia_el_bordo__alcaldia.json",
+        "size_kb": 7.4
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "patia_el_bordo__concejo.json",
+        "size_kb": 80.8
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "patia_el_bordo__concejo.json",
+        "size_kb": 47.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "patia_el_bordo__gobernacion.json",
+        "size_kb": 17.6
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "patia_el_bordo__gobernacion.json",
+        "size_kb": 7.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "patia_el_bordo__asamblea.json",
+        "size_kb": 98.9
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "patia_el_bordo__asamblea.json",
+        "size_kb": 48.2
+      }
+    ]
+  },
+  {
+    "slug": "piamonte",
+    "name": "Piamonte",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "piamonte__alcaldia.json",
+        "size_kb": 12.3
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "piamonte__concejo.json",
+        "size_kb": 67.6
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "piamonte__gobernacion.json",
+        "size_kb": 13.1
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "piamonte__asamblea.json",
+        "size_kb": 87.4
+      }
+    ]
+  },
+  {
+    "slug": "piendamo",
+    "name": "Piendamo",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "piendamo__alcaldia.json",
+        "size_kb": 25.0
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "piendamo__concejo.json",
+        "size_kb": 160.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "piendamo__gobernacion.json",
+        "size_kb": 23.8
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "piendamo__asamblea.json",
+        "size_kb": 166.7
+      }
+    ]
+  },
+  {
+    "slug": "popayan",
+    "name": "Popayan",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "popayan__alcaldia.json",
+        "size_kb": 104.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "popayan__concejo.json",
+        "size_kb": 1328.0
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "popayan__gobernacion.json",
+        "size_kb": 84.5
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "popayan__asamblea.json",
+        "size_kb": 731.4
+      },
+      {
+        "slug": "jal",
+        "name": "JAL / Ediles",
+        "file": "popayan__jal.json",
+        "size_kb": 173.6
+      }
+    ]
+  },
+  {
+    "slug": "puerto_tejada",
+    "name": "Puerto Tejada",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "puerto_tejada__alcaldia.json",
+        "size_kb": 19.4
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "puerto_tejada__concejo.json",
+        "size_kb": 190.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "puerto_tejada__gobernacion.json",
+        "size_kb": 15.8
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "puerto_tejada__asamblea.json",
+        "size_kb": 145.0
+      }
+    ]
+  },
+  {
+    "slug": "purace_coconuco",
+    "name": "Purace (Coconuco)",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "purace_coconuco__alcaldia.json",
+        "size_kb": 5.0
+      },
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "purace_coconuco__alcaldia.json",
+        "size_kb": 2.7
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "purace_coconuco__concejo.json",
+        "size_kb": 29.9
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "purace_coconuco__concejo.json",
+        "size_kb": 18.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "purace_coconuco__gobernacion.json",
+        "size_kb": 5.5
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "purace_coconuco__gobernacion.json",
+        "size_kb": 2.7
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "purace_coconuco__asamblea.json",
+        "size_kb": 54.5
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "purace_coconuco__asamblea.json",
+        "size_kb": 28.2
+      }
+    ]
+  },
+  {
+    "slug": "rosas",
+    "name": "Rosas",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "rosas__alcaldia.json",
+        "size_kb": 7.8
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "rosas__concejo.json",
+        "size_kb": 69.0
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "rosas__gobernacion.json",
+        "size_kb": 8.9
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "rosas__asamblea.json",
+        "size_kb": 86.6
+      }
+    ]
+  },
+  {
+    "slug": "san_sebastian",
+    "name": "San Sebastian",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "san_sebastian__alcaldia.json",
+        "size_kb": 5.8
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "san_sebastian__concejo.json",
+        "size_kb": 28.8
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "san_sebastian__gobernacion.json",
+        "size_kb": 9.4
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "san_sebastian__asamblea.json",
+        "size_kb": 78.0
+      }
+    ]
+  },
+  {
+    "slug": "santa_rosa",
+    "name": "Santa Rosa",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "santa_rosa__alcaldia.json",
+        "size_kb": 11.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "santa_rosa__concejo.json",
+        "size_kb": 51.4
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "santa_rosa__gobernacion.json",
+        "size_kb": 12.8
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "santa_rosa__asamblea.json",
+        "size_kb": 84.8
+      }
+    ]
+  },
+  {
+    "slug": "santander_de_quilichao",
+    "name": "Santander de Quilichao",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "santander_de_quilichao__alcaldia.json",
+        "size_kb": 23.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "santander_de_quilichao__concejo.json",
+        "size_kb": 280.9
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "santander_de_quilichao__gobernacion.json",
+        "size_kb": 25.9
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "santander_de_quilichao__asamblea.json",
+        "size_kb": 224.4
+      }
+    ]
+  },
+  {
+    "slug": "silvia",
+    "name": "Silvia",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "silvia__alcaldia.json",
+        "size_kb": 22.3
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "silvia__concejo.json",
+        "size_kb": 91.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "silvia__gobernacion.json",
+        "size_kb": 23.4
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "silvia__asamblea.json",
+        "size_kb": 136.6
+      }
+    ]
+  },
+  {
+    "slug": "sotara_paispamba",
+    "name": "Sotara (Paispamba)",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "sotara_paispamba__alcaldia.json",
+        "size_kb": 7.9
+      },
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "sotara_paispamba__alcaldia.json",
+        "size_kb": 2.6
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "sotara_paispamba__concejo.json",
+        "size_kb": 45.7
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "sotara_paispamba__concejo.json",
+        "size_kb": 19.0
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "sotara_paispamba__gobernacion.json",
+        "size_kb": 9.8
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "sotara_paispamba__gobernacion.json",
+        "size_kb": 4.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "sotara_paispamba__asamblea.json",
+        "size_kb": 67.9
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "sotara_paispamba__asamblea.json",
+        "size_kb": 34.9
+      }
+    ]
+  },
+  {
+    "slug": "suarez",
+    "name": "Suarez",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "suarez__alcaldia.json",
+        "size_kb": 12.5
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "suarez__concejo.json",
+        "size_kb": 77.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "suarez__gobernacion.json",
+        "size_kb": 16.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "suarez__asamblea.json",
+        "size_kb": 113.0
+      }
+    ]
+  },
+  {
+    "slug": "sucre",
+    "name": "Sucre",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "sucre__alcaldia.json",
+        "size_kb": 8.6
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "sucre__concejo.json",
+        "size_kb": 57.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "sucre__gobernacion.json",
+        "size_kb": 12.4
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "sucre__asamblea.json",
+        "size_kb": 86.4
+      }
+    ]
+  },
+  {
+    "slug": "timbio",
+    "name": "Timbio",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "timbio__alcaldia.json",
+        "size_kb": 17.1
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "timbio__concejo.json",
+        "size_kb": 148.0
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "timbio__gobernacion.json",
+        "size_kb": 17.1
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "timbio__asamblea.json",
+        "size_kb": 139.9
+      }
+    ]
+  },
+  {
+    "slug": "timbiqui",
+    "name": "Timbiqui",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "timbiqui__alcaldia.json",
+        "size_kb": 22.9
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "timbiqui__concejo.json",
+        "size_kb": 112.2
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "timbiqui__gobernacion.json",
+        "size_kb": 27.2
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "timbiqui__asamblea.json",
+        "size_kb": 121.6
+      }
+    ]
+  },
+  {
+    "slug": "toribio",
+    "name": "Toribio",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "toribio__alcaldia.json",
+        "size_kb": 7.9
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "toribio__concejo.json",
+        "size_kb": 39.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "toribio__gobernacion.json",
+        "size_kb": 12.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "toribio__asamblea.json",
+        "size_kb": 89.0
+      }
+    ]
+  },
+  {
+    "slug": "totoro",
+    "name": "Totoro",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "totoro__alcaldia.json",
+        "size_kb": 8.9
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "totoro__concejo.json",
+        "size_kb": 62.3
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "totoro__gobernacion.json",
+        "size_kb": 13.0
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "totoro__asamblea.json",
+        "size_kb": 104.3
+      }
+    ]
+  },
+  {
+    "slug": "villa_rica",
+    "name": "Villa Rica",
+    "corporaciones": [
+      {
+        "slug": "alcaldia",
+        "name": "Alcaldía",
+        "file": "villa_rica__alcaldia.json",
+        "size_kb": 6.7
+      },
+      {
+        "slug": "concejo",
+        "name": "Concejo Municipal",
+        "file": "villa_rica__concejo.json",
+        "size_kb": 77.1
+      },
+      {
+        "slug": "gobernacion",
+        "name": "Gobernación",
+        "file": "villa_rica__gobernacion.json",
+        "size_kb": 6.6
+      },
+      {
+        "slug": "asamblea",
+        "name": "Asamblea Departamental",
+        "file": "villa_rica__asamblea.json",
+        "size_kb": 85.9
+      }
+    ]
+  }
+]
